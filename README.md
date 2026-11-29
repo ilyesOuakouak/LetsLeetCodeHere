@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0417-pacific-atlantic-water-flow) |
+| [0435-non-overlapping-intervals](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0435-non-overlapping-intervals) |
 | [0518-coin-change-ii](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0560-subarray-sum-equals-k) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0973-k-closest-points-to-origin) |
 ## Linked List
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0322-coin-change) |
+| [0435-non-overlapping-intervals](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0435-non-overlapping-intervals) |
 | [0518-coin-change-ii](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -383,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0134-gas-station) |
+| [0435-non-overlapping-intervals](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0621-task-scheduler) |
 | [0763-partition-labels](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0763-partition-labels) |
 ## Combinatorics
