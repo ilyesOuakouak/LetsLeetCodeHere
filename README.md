@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0621-task-scheduler) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0242-valid-anagram) |
 | [0394-decode-string](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0692-top-k-frequent-words) |
 | [0752-open-the-lock](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0752-open-the-lock) |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/0567-permutation-in-string) |
 | [1004-max-consecutive-ones-iii](https://github.com/ilyesOuakouak/LetsLeetCodeHere/tree/master/1004-max-consecutive-ones-iii) |
 ## Math
